@@ -101,3 +101,31 @@ h1 {
     transform: scale(1);
   }
 }
+
+@media (max-width: 500px) {
+  .container {
+    padding: 15px;
+  }
+
+  .card {
+    padding: 20px;
+    border-radius: 15px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  .search {
+    flex-direction: column;
+  }
+
+  .search input,
+  .search button {
+    width: 100%;
+  }
+
+  .temp {
+    font-size: 40px;
+  }
+}
